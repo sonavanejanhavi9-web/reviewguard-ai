@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+backend/.env
+backend/reviewguard.db
+*.sqlite3
+# Node
+node_modules/
+.next/
+out/
+frontend/.env.local
+# Model artifacts and user-provided datasets
+ml/models/*.joblib
+ml/datasets/**/*.csv
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

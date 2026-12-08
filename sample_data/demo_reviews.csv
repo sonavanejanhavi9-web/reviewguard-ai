@@ -1,0 +1,15 @@
+product_name,review_text,rating,verified_purchase,review_date,reviewer_id
+Sony Wireless Headphones,"The sound quality is excellent and the battery lasts all day. Comfortable for long calls.",5,true,2026-09-01,customer_001
+Sony Wireless Headphones,"The microphone quality is disappointing and people can barely hear me on calls.",2,true,2026-09-02,customer_002
+Sony Wireless Headphones,"Good sound, decent battery life, but the buttons are a little confusing.",4,true,2026-09-02,customer_003
+Sony Wireless Headphones,"BUY NOW!!! Best product ever, amazing amazing amazing, five stars guaranteed!!!",5,false,2026-09-02,customer_004
+Sony Wireless Headphones,"The headphones stopped connecting to Bluetooth after two days. Support has not replied.",1,false,2026-09-03,customer_005
+Pixel Phone,"Camera photos look sharp in daylight and the display is bright. Battery is only average.",4,true,2026-09-03,customer_006
+Pixel Phone,"Battery drains quickly and the phone gets hot while charging. Not happy with this purchase.",2,true,2026-09-04,customer_007
+Pixel Phone,"Camera photos look sharp in daylight and the display is bright. Battery is only average.",4,true,2026-09-04,customer_008
+Pixel Phone,"The screen is beautiful, apps open fast, and the design feels premium.",5,true,2026-09-05,customer_009
+Pixel Phone,"Terrible service and a slow refund. The product itself works fine but support is poor.",2,false,2026-09-06,customer_010
+Smart Watch,"Battery lasts two days, steps are easy to read, and setup was simple.",5,true,2026-09-06,customer_011
+Smart Watch,"Very poor battery life. The display freezes and the app crashes every morning.",1,false,2026-09-07,customer_012
+Smart Watch,"It is okay for the price. Nothing special, but it does the basic things.",3,true,2026-09-07,customer_013
+Smart Watch,"Amazing product, must buy, best product ever, highly recommend to everyone!!!",5,false,2026-09-08,customer_014
